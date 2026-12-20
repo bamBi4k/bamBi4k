@@ -48,9 +48,7 @@ Always down to tweak configs, performance scripts, and competitive setups.
 <br/><br/>
 
 <!-- Optional Compact GIF Slot (remove if unused) -->
-<img src="YOUR_GIF_URL_HERE" width="100%" alt="bamBi vibe gif" />
-
-    </td>
+<img src="https://64.media.tumblr.com/tumblr_mbixduFBza1qh7gfao1_400.gif" width="100%" alt="bamBi vibe gif" />
   </tr>
 </table>
 
